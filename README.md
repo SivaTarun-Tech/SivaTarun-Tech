@@ -9,7 +9,7 @@
 ## 🚀 About Me
 - 🌱 Learning Data Structures & Algorithms  
 - 💡 Interested in Data Analytics & Cloud  
-- 🎯 Goal: Work in Deloitte / Genpact  
+
 
 ---
 
