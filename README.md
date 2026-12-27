@@ -1,45 +1,57 @@
-Hi, I’m Siva Tarun (@SivaTarun-Tech)  
+# Hi, I'm Nimmaluri Siva Tarun 👋
 
-🚀 Aspiring Software Developer passionate about building efficient, scalable, and practical applications using modern technologies.
+**Data Analyst Fresher | Python, SQL, Pandas, Excel | Data Cleaning, EDA & Dashboards | Hyderabad**
 
-I enjoy solving real-world problems through programming, working on data-driven applications, and continuously improving my skills in software development and problem solving.
+B.Tech ECE graduate (2025) from Marri Laxman Reddy Institute of Technology and Management, Hyderabad. I turn raw, messy data into clean tables, clear charts and simple business answers.
 
----
-
-💼 What I Do
-- Practice Data Structures & Algorithms to strengthen problem-solving skills  
-- Build projects using Python, Java, and web technologies  
-- Work with data analysis and basic machine learning models  
-- Learn and explore cloud and modern development tools  
+📍 Hyderabad, India · **Immediate joiner** · Open to entry-level Data Analyst, Junior Data Analyst, MIS/Reporting Analyst, Business Analyst Trainee and related analyst roles in Hyderabad, Bengaluru, Chennai and Remote (India).
 
 ---
 
-🧠 Tech Stack
-- Languages: Python, Java, SQL  
-- Web: HTML, CSS, JavaScript, React (Basics)  
-- Tools & Libraries: Pandas, NumPy, Scikit-learn  
-- Concepts: Data Structures & Algorithms, OOP  
+## 🛠️ Skills
+
+- **Languages & querying:** Python, SQL (MySQL, PostgreSQL)
+- **Data analysis:** Pandas, NumPy, Scikit-learn, Matplotlib — data cleaning, validation, EDA, visualisation
+- **Reporting:** Excel / Google Sheets (pivot tables, dashboards, summary reports)
+- **Also:** Manual testing basics, SDLC, test cases, Postman / REST API testing
+- **Currently learning (basic level):** Power BI, Tableau, ETL basics, AWS basics, Agile/Scrum
+
+## 🎓 Certifications
+
+- Deloitte Data Analytics
+- Google Generative AI
+- LearnTube Complete Data Analytics (100%)
+- Cloud Native Workshop, IIT Hyderabad
 
 ---
 
-📌 Featured Project
-🔹 Customer Churn Prediction  
-- Developed a machine learning model to predict customer churn  
-- Performed data preprocessing and model evaluation  
-- Used Python, Pandas, and Logistic Regression  
+## 📌 Featured Projects
 
-👉 https://github.com/SivaTarun-Tech/customer-churn-prediction  
+### 🔹 E-commerce Sales Analysis — Python, Pandas, SQL, Excel
+👉 https://github.com/SivaTarun-Tech/ecommerce-sales-analysis
+
+- Portfolio project on a **clearly labelled synthetic sample dataset** (1,200 generated orders — not real company data).
+- Cleaned the data with Pandas (fixed messy city names, dropped invalid rows → 1,198 clean orders), then analysed revenue by month, category, city and payment method.
+- Wrote 8 SQL queries (GROUP BY, HAVING, aggregations) and built an Excel summary workbook plus Matplotlib charts.
+- Sample findings: ₹2.67 crore total revenue, Electronics the top category (68.8%), Hyderabad the top city, 8.51% return rate.
+
+### 🔹 Customer Churn Prediction — Python, Pandas, Scikit-learn
+👉 https://github.com/SivaTarun-Tech/customer-churn-prediction
+
+- Built a machine learning model to predict customer churn.
+- Performed data preprocessing, exploratory analysis and model evaluation.
+- Used Python, Pandas and Logistic Regression.
 
 ---
 
-🤝 Open To
-- Entry-level Software Developer roles  
-- Internship opportunities  
-- Learning and collaboration on real-world projects  
+## 🤝 Open To
 
----
+- Entry-level Data Analyst / Junior Data Analyst roles
+- MIS, Reporting, Business / Operations Analyst trainee roles
+- Learning and collaboration on data projects
 
-📫 Let’s Connect
-📧 Email: tarun94666@gmail.com  
-💼 LinkedIn: https://www.linkedin.com/in/nimmaluri-siva-tarun-4780b1290/  
-💻 GitHub: https://github.com/SivaTarun-Tech  
+## 📫 Let's Connect
+
+- 📧 Email: tarunnimmaluri@gmail.com
+- 💼 LinkedIn: https://www.linkedin.com/in/nimmaluri-siva-tarun-4780b1290/
+- 💻 GitHub: https://github.com/SivaTarun-Tech
