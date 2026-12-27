@@ -2,7 +2,7 @@
 
 **Data Analyst Fresher | Python, SQL, Pandas, Excel | Data Cleaning, EDA & Dashboards | Hyderabad**
 
-B.Tech ECE graduate (2025) from Marri Laxman Reddy Institute of Technology and Management, Hyderabad. I turn raw, messy data into clean tables, clear charts and simple business answers.
+B.Tech ECE graduate from Marri Laxman Reddy Institute of Technology and Management, Hyderabad. I turn raw, messy data into clean tables, clear charts and simple business answers.
 
 📍 Hyderabad, India · **Immediate joiner** · Open to entry-level Data Analyst, Junior Data Analyst, MIS/Reporting Analyst, Business Analyst Trainee and related analyst roles in Hyderabad, Bengaluru, Chennai and Remote (India).
 
@@ -10,11 +10,10 @@ B.Tech ECE graduate (2025) from Marri Laxman Reddy Institute of Technology and M
 
 ## 🛠️ Skills
 
-- **Languages & querying:** Python, SQL (MySQL, PostgreSQL)
+- **Languages & querying:** Python, SQL
 - **Data analysis:** Pandas, NumPy, Scikit-learn, Matplotlib — data cleaning, validation, EDA, visualisation
-- **Reporting:** Excel / Google Sheets (pivot tables, dashboards, summary reports)
-- **Also:** Manual testing basics, SDLC, test cases, Postman / REST API testing
-- **Currently learning (basic level):** Power BI, Tableau, ETL basics, AWS basics, Agile/Scrum
+- **Reporting:** Excel / Google Sheets / Power BI / Tableau (pivot tables, dashboards, summary reports)
+- **Currently learning (basic level):** ETL basics, AWS basics, Agile/Scrum
 
 ## 🎓 Certifications
 
